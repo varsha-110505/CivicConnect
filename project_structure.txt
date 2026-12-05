@@ -1,0 +1,25 @@
+CivicConnect/
+├── ai-service/
+│   ├── main.py
+│   ├── priority_model.py
+│   ├── requirements.txt
+│   └── .env.example
+├── backend/
+│   ├── migrations/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   ├── repositories/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── workers/
+│   ├── package.json
+│   └── .env.example
+├── frontend/
+│   ├── src/
+│   ├── package.json
+│   └── .env.example
+├── docs/
+├── .gitignore
+└── README.md

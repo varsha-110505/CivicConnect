@@ -1,0 +1,166 @@
+/* Photo uploads and attached-image presentation for CivicConnect */
+.cc-photo-field-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cc-photo-field-heading label {
+  margin-bottom: 0;
+}
+
+.cc-photo-field-heading label span,
+.cc-photo-field-heading small,
+.cc-photo-help {
+  color: #738096;
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
+.cc-photo-input {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 11px 12px;
+  border: 1px dashed #b9c5d6;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #344256;
+  font: inherit;
+  font-size: 0.87rem;
+}
+
+.cc-photo-input:focus-visible,
+.cc-photo-input:focus {
+  outline: 2px solid #91b4ff;
+  outline-offset: 2px;
+  border-color: #4b83f5;
+}
+
+.cc-photo-help {
+  display: block;
+  margin: 8px 0 0;
+  line-height: 1.5;
+}
+
+.cc-photo-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 13px;
+}
+
+.cc-photo-preview-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e0e7f0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.cc-photo-preview-card img {
+  display: block;
+  width: 100%;
+  height: 104px;
+  object-fit: cover;
+  background: #eef2f7;
+}
+
+.cc-photo-preview-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 8px;
+}
+
+.cc-photo-preview-footer span {
+  min-width: 0;
+  overflow: hidden;
+  color: #4a586d;
+  font-size: 0.7rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cc-photo-preview-footer button {
+  flex: 0 0 auto;
+  padding: 3px 0 3px 4px;
+  border: 0;
+  background: transparent;
+  color: #b42318;
+  font: inherit;
+  font-size: 0.7rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.cc-photo-preview-footer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cc-issue-photo-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 12px 0 6px;
+}
+
+.cc-issue-photo-link {
+  display: block;
+  position: relative;
+  width: 98px;
+  height: 82px;
+  overflow: hidden;
+  border: 1px solid #dbe3ef;
+  border-radius: 10px;
+  background: #eef2f7;
+  text-decoration: none;
+}
+
+.cc-issue-photo-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 160ms ease;
+}
+
+.cc-issue-photo-link:hover img {
+  transform: scale(1.04);
+}
+
+.cc-issue-photo-link span {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 4px 5px;
+  background: rgb(18 31 49 / 72%);
+  color: white;
+  font-size: 0.66rem;
+  text-align: center;
+}
+
+.cc-issue-photo-unavailable {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 6px 10px;
+  border: 1px solid #e0e7f0;
+  border-radius: 8px;
+  color: #738096;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 520px) {
+  .cc-photo-preview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cc-photo-preview-card img {
+    height: 94px;
+  }
+}
